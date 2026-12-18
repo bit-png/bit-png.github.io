@@ -1,0 +1,14 @@
+main:
+  - title: "Home"
+    url: /
+
+  - title: "About"
+    url: /about/
+
+  - title: "Blog"
+    url: /blog/
+
+  - title: "GitHub"
+    url: https://github.com/yourusername
+    target: _blank
+    description: "Visit my GitHub profile"
