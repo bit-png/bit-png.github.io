@@ -13,7 +13,9 @@ url: "https://bit-png.github.io"  # the base hostname & protocol for your site
 #remote_theme: pages-themes/tactile@v0.2.0
 #remote_theme: pages-themes/hacker@v0.2.0
 #remote_theme: Huxpro/huxpro.github.io
-#remote_theme: daattali/beautiful-jekyll@6.0.1
+remote_theme: daattali/beautiful-jekyll@6.0.1
+# I dislike this one. 
+# remote_theme: mmistakes/minimal-mistakes
 
 # Note: If we opt to use Beautiful-jekyll in the future, this is what the navbar config would be...
 # (If we continue using minimal-mistakes, it's in the _data folder)
@@ -28,12 +30,11 @@ navbar-links:
   Author's home: "https://deanattali.com"
 
 
-remote_theme: mmistakes/minimal-mistakes
 
 plugins:
 - jekyll-remote-theme # add this line to the plugins list if you already have one
 # The rest of these are allegedly for minimal-mistakes. Although the top one is the only one I probably need.
-- jekyll-include-cache
-- jekyll-feed
-- jekyll-seo-tag
-- jekyll-sitemap
+#- jekyll-include-cache
+#- jekyll-feed
+#- jekyll-seo-tag
+#- jekyll-sitemap
