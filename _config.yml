@@ -4,6 +4,8 @@ email:
 masthead_title: ""
 links:
    - about: "about"
+
+remove-ads: true
    
 description: > # this means to ignore newlines until "baseurl:"
   random thoughts on technology and life from someone qualified to speak on neither
