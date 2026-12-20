@@ -1,4 +1,5 @@
 *.gem
+.dead
 .bundle
 .jekyll-cache
 .sass-cache
