@@ -14,7 +14,6 @@ jekyll-archives:
   enabled:
     - categories
     - tags
-    - authors
   layouts:
     category: archive-taxonomy
     tag: archive-taxonomy
