@@ -156,6 +156,12 @@ this far.)
 
 ## Miscellaneous post-publish issues
 
+### Updated pages in _layouts aren't working?
+
+For some reason, .md files ended up taking precedence over .html.
+
+Instead of questioning this logic, I just renamed the files.
+
 ### jekyll-archive not working?
 
 I don't know if I have a solution yet, but I found this recommendation from the official
