@@ -9,15 +9,34 @@ description: a minimal, text focused blog theme
 
 
 #########################
+# Configure jekyll-archives
+jekyll-archives:
+  enabled:
+    - categories
+    - tags
+  layouts:
+    category: archive-taxonomy
+    tag: archive-taxonomy
+  permalinks:
+    category: /category/:name/
+    tag: /tag/:name/
+
+
+
+
+#########################
 # more settings
 
 plugins:
   - jekyll-redirect-from
   - jekyll-remote-theme
+  - jekyll-archives
 
 whitelist:
   - jekyll-redirect-from
   - jekyll-remote-theme
+  # Not sure if I actually need this
+  - jekyll-archives
 
 remote_theme: knhash/jekyllBear
 
