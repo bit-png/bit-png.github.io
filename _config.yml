@@ -1,7 +1,7 @@
 ###########
 # site.title
 
-title: jekyllBear
+title: least worst
 description: a minimal, text focused blog theme
 # baseurl: "/jekyllBear" # the subpath of your site, e.g. /blog/
 # url: "https://knhash.in/jekyllBear" # the base hostname & protocol for your site
@@ -14,6 +14,7 @@ jekyll-archives:
   enabled:
     - categories
     - tags
+    - authors
   layouts:
     category: archive-taxonomy
     tag: archive-taxonomy
@@ -21,7 +22,21 @@ jekyll-archives:
     category: /category/:name/
     tag: /tag/:name/
 
-
+#########################
+# Authors section. Replaces a section that I got from jekyllBear below.
+collections:
+  authors: 
+    output: true
+    permalink: /authors/:name
+defaults:
+  # An entry in list defined with "-"
+  -
+    scope:
+      path: ""
+      type: authors
+    values:
+      layout: author
+    
 
 
 #########################
@@ -55,17 +70,20 @@ compress_html:
 #   sass_dir: css
 #   style:    compressed
 
-collections:
-  my_tags:
-    output: true
-    permalink: /tagged/:slug/
-defaults:
-  -
-    scope:
-      path: ""
-      type: my_tags
-    values:
-      layout: tagged
+# removed in favor of authors. 
+# If you want to do both, be sure
+# to combine these two sections.
+#collections:
+#  my_tags:
+#    output: true
+#    permalink: /tagged/:slug/
+#defaults:
+#  -
+#    scope:
+#      path: ""
+#      type: my_tags
+#    values:
+#      layout: tagged
 
 # baseurl: ""
 permalink: /blog/:slug
@@ -79,7 +97,7 @@ exclude:
 exclude: [vendor]
 
 Blog: /blog
-Life: /life
+# Life: /life
 
 # Add general links to site pages here
 links:

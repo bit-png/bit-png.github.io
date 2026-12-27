@@ -1,8 +1,9 @@
 ---
 layout: post
 title: Adding tags to a Jekyll theme that's missing them
+author: bit-png
 subtitle: 
-date: 2026-12-26 00:00:00
+date: 2026-12-26 12:00:00
 tags:
 - meta
 - jekyll
