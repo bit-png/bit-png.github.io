@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Fixing up a blog
+author: bit-png
 subtitle: Learning from the community's mistakes and making many of my own
 description: Trying to find where everybody else has gone wrong, so I can go right
 date: 2026-12-26 12:00:10
 tags:
 - meta
 - jekyll
-author: bit-png
 ---
 
 The first thing I thought about Jekyll was that the blog software had been largely abandoned,
@@ -21,6 +21,7 @@ from brightest to dimmest:
 - [Michael Currin][0] maintains a decent blog that is as beginner-friendly as one could hope,
 saying that somebody with no knowledge as a software developer was able to start writing Jekyll blogs
 instead of first worrying about getting Jekyll to run on their computer from scratch.
+- The [Jekyll Doc Theme][1a] documentation from the "I'd Rather Be Writing blog" surprised me!
 - [JekyllHub][6] has a collection of various tutorials that are probably a backdoor to sell
 its own services, but at least does a decent job of maintaining them
 - [GitHub itself][5] maintains a blog that is somewhat helpful for people who are looking
@@ -72,7 +73,7 @@ extra effort. The trick is to just get the blog looking nice.
 So far, my issues:
 
 problem | priority | effort
--|-|-
+--------|----------|--------
 Adding tags to this blog | highest | done (in this fork) thanks to [jekyll-archives][10]!
 Removing legacy tags that shipped with jekyllBear | high | done! (see below)
 Adding "author" | medium | done! (ditto)
@@ -150,6 +151,8 @@ themselves...
 ```
 {% endraw %}
 
+(Many thanks to the [StackOverflow post][12] linked from a [blogger Hani Sarji][13] that got me
+this far.)
 
 [0]:  https://michaelcurrin.github.io/dev-cheatsheets/cheatsheets/jekyll/liquid/for-loops.html
 [1]:  https://mullenweg.wtf/
@@ -160,6 +163,9 @@ themselves...
 [6]:  https://jekyllhub.com/tutorial/2026/02/25/jekyll-tag-category-pages/
 [7]:  https://knhash.in/jekyllBear
 [8]:  https://knhash.in/
-[9]:  https://github.com/bena-tshishiku/jekyllbear
+[9]:  https://github.com/knhash/jekyllBear/
 [10]: https://github.com/jekyll/jekyll-archives/blob/master/docs/layouts.md
 [11]: https://jekyllhub.com/tutorial/2026/05/26/jekyll-multi-author-blog/
+[12]: https://stackoverflow.com/questions/3426182/how-to-escape-liquid-template-tags
+[13]: https://hanisarji.com/zine-hs/2021/01/16/liquid-tags-jekyll/
+[1a]: https://idratherbewriting.com/documentation-theme-jekyll/mydoc_conditional_logic.html

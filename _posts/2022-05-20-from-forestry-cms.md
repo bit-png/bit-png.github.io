@@ -8,6 +8,7 @@ tags:
 - fiction
 categories:
 - general
+author: knhash
 
 ---
 So turns out that there _is_ a way to write via the web!
