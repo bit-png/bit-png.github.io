@@ -154,6 +154,11 @@ themselves...
 (Many thanks to the [StackOverflow post][12] linked from a [blogger Hani Sarji][13] that got me
 this far.)
 
+## jekyll-archives not working?
+
+I don't know if I have a solution yet, but I found this recommendation from the official
+Jekyll site: [enable GitHub actions][14].
+
 [0]:  https://michaelcurrin.github.io/dev-cheatsheets/cheatsheets/jekyll/liquid/for-loops.html
 [1]:  https://mullenweg.wtf/
 [2]:  https://techcrunch.com/2025/01/12/wordpress-vs-wp-engine-drama-explained/
@@ -169,3 +174,4 @@ this far.)
 [12]: https://stackoverflow.com/questions/3426182/how-to-escape-liquid-template-tags
 [13]: https://hanisarji.com/zine-hs/2021/01/16/liquid-tags-jekyll/
 [1a]: https://idratherbewriting.com/documentation-theme-jekyll/mydoc_conditional_logic.html
+[14]: https://jekyllrb.com/docs/continuous-integration/github-actions/
