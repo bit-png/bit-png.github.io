@@ -1,6 +1,6 @@
 # jekyllBear template
 
-A minimal blog site you can use with GitHub Pages to launch your own[bearblog](https://bearblog.dev/)-like
+A minimal blog site you can use with GitHub Pages to launch your own [bearblog](https://bearblog.dev/)-like
 blog, without worrying about code and configuration.
 
 ## Testing locally
