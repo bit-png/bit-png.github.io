@@ -2,7 +2,7 @@
 layout: post
 title: Adding tags to a Jekyll theme that's missing them
 subtitle: 
-date: 2026-12-26
+date: 2026-12-26 00:00:00
 tags:
 - meta
 - jekyll
@@ -23,11 +23,13 @@ The more robust implementation wouldn't be possible without [jekyll-archives][2]
 with collecting the names of tags, categories, and even months and years, and publishing 
 specific pages where you can view every post that qualifies within one of those.
 
-For now, I'm using both, for example you can try both solutions here:
+For now, I'm using a hybrid of the recommendations, which can be tested out below
 
-- [The homebrew](./)
+- [The original which shipped with bear-blog](/tagged/general/)
 - [Jekyll-Archives based](/tag/general/)
 
+As you can see, there are still issues with the hybrid method. It doesn't properly reformat the text it quotes,
+so if you forget to add a subtitle or description, it could create a mess instead.
 
 [0]: https://emmatheeng.github.io/projects/blog_setup/blog-tags.html
 [1]: https://jekyllhub.com/tutorial/2026/02/25/jekyll-tag-category-pages/
