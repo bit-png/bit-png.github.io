@@ -154,10 +154,18 @@ themselves...
 (Many thanks to the [StackOverflow post][12] linked from a [blogger Hani Sarji][13] that got me
 this far.)
 
-## jekyll-archives not working?
+## Miscellaneous post-publish issues
+
+### jekyll-archive not working?
 
 I don't know if I have a solution yet, but I found this recommendation from the official
 Jekyll site: [enable GitHub actions][14].
+
+### GitHub actions not building?
+
+Another potential solution: [Switch the runtime environment to Ubuntu '22][15].
+This was a hack at the time, and a release from 2022 is *quite* long in the tooth,
+but at least it's an option.
 
 [0]:  https://michaelcurrin.github.io/dev-cheatsheets/cheatsheets/jekyll/liquid/for-loops.html
 [1]:  https://mullenweg.wtf/
@@ -175,3 +183,4 @@ Jekyll site: [enable GitHub actions][14].
 [13]: https://hanisarji.com/zine-hs/2021/01/16/liquid-tags-jekyll/
 [1a]: https://idratherbewriting.com/documentation-theme-jekyll/mydoc_conditional_logic.html
 [14]: https://jekyllrb.com/docs/continuous-integration/github-actions/
+[15]: https://talk.jekyllrb.com/t/building-error-on-github-actions/9471
