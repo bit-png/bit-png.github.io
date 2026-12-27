@@ -6,6 +6,9 @@ date: 2022-05-20 18:30:00 +0000
 tags:
 - general
 - fiction
+categories:
+- general
+author: knhash
 
 ---
 So turns out that there _is_ a way to write via the web!
