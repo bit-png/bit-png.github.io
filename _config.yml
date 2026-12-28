@@ -53,7 +53,7 @@ whitelist:
   # Not sure if I actually need this
   - jekyll-archives
 
-remote_theme: knhash/jekyllBear
+remote_theme: bit-png/jekyllBear
 
 markdown: kramdown
 
