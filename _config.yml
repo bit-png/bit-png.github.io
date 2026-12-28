@@ -43,7 +43,6 @@ plugins:
   - jekyll-redirect-from
   - jekyll-remote-theme
   - jekyll-archives
-  - jekyll-admin
 
 whitelist:
   - jekyll-redirect-from
