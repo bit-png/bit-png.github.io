@@ -6,7 +6,7 @@ description: a minimal, text focused blog theme
 # baseurl: "/jekyllBear" # the subpath of your site, e.g. /blog/
 baseurl: "/"
 # url: "https://bit-png.github.io/" # the base hostname & protocol for your site
-url: "/"
+# url: "/"
 # host: 0.0.0.0
 
 
