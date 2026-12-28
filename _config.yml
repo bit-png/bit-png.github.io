@@ -36,20 +36,6 @@ defaults:
     values:
       layout: author
 
-
-#########################
-# jekyll_admin section
-jekyll_admin:
-  hidden_links:
-    # - posts
-    - pages
-    - staticfiles
-    - datafiles
-    - configuration
-  homepage: "pages"
-
-
-
 #########################
 # more settings
 

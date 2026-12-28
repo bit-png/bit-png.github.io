@@ -6,4 +6,3 @@ source "https://rubygems.org"
 gem "jekyll-remote-theme"
 gem "jekyll-redirect-from"
 gem "jekyll-archives"
-gem "jekyll-admin", group: :jekyll_plugins
