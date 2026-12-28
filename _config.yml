@@ -93,8 +93,9 @@ future: false
 exclude:
 - README.md
 - LICENSE.md
-
-exclude: [vendor]
+- LICENSE.TXT
+- vendor
+# exclude: [vendor]
 
 Blog: /blog
 # Life: /life
